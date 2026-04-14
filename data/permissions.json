@@ -1,0 +1,17 @@
+[
+    {
+        "rol": "estudiante",
+        "permisos": [
+            "crear_sesion",
+            "finalizar_sesion"
+        ]
+    },
+    {
+        "rol": "docente",
+        "permisos": [
+            "crear_sesion",
+            "finalizar_sesion",
+            "ver_sesiones"
+        ]
+    }
+]

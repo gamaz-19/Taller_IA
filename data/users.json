@@ -1,0 +1,12 @@
+[
+    {
+        "id": "U001",
+        "nombre": "Maria",
+        "rol": "estudiante"
+    },
+    {
+        "id": "U002",
+        "nombre": "Carlos",
+        "rol": "docente"
+    }
+]
