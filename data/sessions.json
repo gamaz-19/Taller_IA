@@ -1,1 +1,11 @@
-[]
+[
+    {
+        "id": "36078eb5-24bb-4881-b4ad-5432d38a6561",
+        "user_id": "U001",
+        "computer_id": "173527",
+        "hora_inicio": "2026-04-14T07:04:38.064659",
+        "hora_fin": "2026-04-14T07:04:43.023616",
+        "duracion_minutos": 0,
+        "estado": "finalizada"
+    }
+]
